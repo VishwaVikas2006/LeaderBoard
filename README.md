@@ -57,3 +57,4 @@ On first server start, 10 users are inserted if the collection is empty: Rahul, 
 - Move all secrets to environment variables.
 - Set `VITE_API_BASE` to your deployed API URL.
 
+# LeaderBoard
